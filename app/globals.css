@@ -24,11 +24,7 @@ html {
 
 body {
   height: 100%;
-  background-color: var(--bg-color);
-  background-image: url('/images/mur_vegetal.png');
-  background-size: cover;
-  background-attachment: fixed;
-  background-position: center top;
+  background-color: #122217; /* Classic classy dark green */
   color: var(--text-dark);
   font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -37,7 +33,7 @@ body {
   transition: box-shadow 0.3s ease;
 }
 .loyalty-card-container:hover .loyalty-card-glow-bg {
-  box-shadow: 0 0 40px 15px rgba(200, 255, 200, 0.5) !important;
+  box-shadow: 0 0 80px 30px rgba(50, 205, 50, 0.6) !important;
 }
 
 a {
