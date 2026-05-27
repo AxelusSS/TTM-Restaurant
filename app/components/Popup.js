@@ -62,7 +62,8 @@ export default function Popup() {
           ×
         </button>
         <Image 
-          src="/images/ouverture.png?v=2" 
+          unoptimized
+          src="/images/ouverture.png" 
           alt="Grande Ouverture" 
           fill 
           style={{ objectFit: 'contain', borderRadius: '16px' }} 
