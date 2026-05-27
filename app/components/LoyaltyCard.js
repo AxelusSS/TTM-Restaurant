@@ -53,7 +53,7 @@ export default function LoyaltyCard() {
         }}
       >
         <div className="loyalty-card-glow-bg" style={{ position: 'absolute', inset: '10px', borderRadius: '16px', zIndex: 0, transition: 'box-shadow 0.3s ease' }}></div>
-        <Image src="/images/cartefidelité.png" alt="Carte de Fidélité" fill style={{ objectFit: 'contain', zIndex: 1 }} />
+        <Image src="/images/cartefidelité.png?v=2" alt="Carte de Fidélité" fill style={{ objectFit: 'contain', zIndex: 1 }} />
       </div>
     </section>
   );
