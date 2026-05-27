@@ -21,17 +21,18 @@ export default function Header() {
       zIndex: 90,
     }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-        <div style={{ width: '60px', height: '60px', borderRadius: '50%', overflow: 'hidden', border: '3px solid var(--wood-base)' }}>
-          <Image src="/images/logo_ttm.png" alt="TTM Logo" width={60} height={60} style={{ objectFit: 'cover' }} />
+        <div style={{ width: '80px', height: '80px', borderRadius: '50%', overflow: 'hidden', border: '3px solid var(--wood-base)' }}>
+          <Image src="/images/logo.png" alt="TTM Logo" width={80} height={80} style={{ objectFit: 'contain', background: 'white' }} />
         </div>
         <h1 className="title" style={{ fontSize: '1.8rem', margin: 0 }}>TTM - Toute Ta Mif</h1>
       </div>
       
       <nav>
-        <a href="#menu" style={{ marginRight: '20px', fontWeight: 'bold', color: 'var(--wood-dark)' }}>La Carte</a>
-        <a href="#fidelite" style={{ marginRight: '20px', fontWeight: 'bold', color: 'var(--wood-dark)' }}>Fidélité</a>
+        <a href="/#menu" style={{ marginRight: '20px', fontWeight: 'bold', color: 'var(--wood-dark)' }}>La Carte</a>
+        <a href="/#fidelite" style={{ marginRight: '20px', fontWeight: 'bold', color: 'var(--wood-dark)' }}>Fidélité</a>
+        <a href="/contact" style={{ marginRight: '20px', fontWeight: 'bold', color: 'var(--wood-dark)' }}>Contact</a>
         
-        <a href="#panier" className="btn" style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+        <a href="/#panier" className="btn" style={{ position: 'relative', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
           <span>🛒 Panier</span>
           {cartItemCount > 0 && (
             <span style={{
