@@ -38,21 +38,21 @@ export default function LoyaltyCard() {
         ref={cardRef}
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
+        className="loyalty-card-glow"
         style={{
           width: '100%',
           maxWidth: '800px',
           margin: '0 auto',
           position: 'relative',
           borderRadius: '16px',
-          boxShadow: '0 20px 40px rgba(0,0,0,0.4)',
           transformStyle: 'preserve-3d',
           transform: `rotateX(${rotation.x}deg) rotateY(${rotation.y}deg)`,
-          transition: 'transform 0.1s ease-out, box-shadow 0.3s ease',
           aspectRatio: '3/2',
-          overflow: 'hidden'
+          overflow: 'visible', // allow glow to show
+          background: 'transparent'
         }}
       >
-        <Image src="/images/cartefidelité.png" alt="Carte de Fidélité" fill style={{ objectFit: 'contain', background: 'transparent' }} />
+        <Image src="/images/cartefidelité.png" alt="Carte de Fidélité" fill style={{ objectFit: 'contain' }} />
       </div>
     </section>
   );

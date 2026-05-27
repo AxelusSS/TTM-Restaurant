@@ -21,8 +21,8 @@ export default function Header() {
       zIndex: 90,
     }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
-        <div style={{ width: '80px', height: '80px', borderRadius: '50%', overflow: 'hidden', border: '3px solid var(--wood-base)' }}>
-          <Image src="/images/logo.png" alt="TTM Logo" width={80} height={80} style={{ objectFit: 'contain', background: 'white' }} />
+        <div style={{ position: 'relative', width: '80px', height: '80px' }}>
+          <Image src="/images/logo.png" alt="TTM Logo" fill style={{ objectFit: 'contain' }} />
         </div>
         <h1 className="title" style={{ fontSize: '1.8rem', margin: 0 }}>TTM - Toute Ta Mif</h1>
       </div>
