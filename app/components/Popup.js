@@ -1,6 +1,5 @@
 "use client";
 import React, { useState, useEffect } from 'react';
-import Image from 'next/image';
 
 export default function Popup() {
   const [isOpen, setIsOpen] = useState(false);
@@ -29,11 +28,9 @@ export default function Popup() {
     }}>
       <div style={{
         position: 'relative',
-        width: '100%',
-        maxWidth: '700px',
-        aspectRatio: '16/9',
+        display: 'inline-block',
         backgroundColor: 'transparent',
-        borderRadius: '24px',
+        borderRadius: '16px',
         boxShadow: '0 25px 50px rgba(0,0,0,0.5)',
         animation: 'fadeInUp 0.5s ease-out'
       }}>
@@ -61,12 +58,17 @@ export default function Popup() {
         >
           ×
         </button>
-        <Image 
-          unoptimized
+        <img 
           src="/images/ouverture.png" 
           alt="Grande Ouverture" 
-          fill 
-          style={{ objectFit: 'contain', borderRadius: '16px' }} 
+          style={{ 
+            display: 'block',
+            maxWidth: '95vw', 
+            maxHeight: '90vh', 
+            width: 'auto',
+            height: 'auto',
+            borderRadius: '16px' 
+          }} 
         />
       </div>
       <style jsx>{`
