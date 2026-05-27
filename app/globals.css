@@ -33,11 +33,11 @@ body {
   font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
 }
 
-.loyalty-card-glow {
-  transition: box-shadow 0.3s ease, transform 0.1s ease-out;
+.loyalty-card-glow-bg {
+  transition: box-shadow 0.3s ease;
 }
-.loyalty-card-glow:hover {
-  box-shadow: 0 0 40px 15px rgba(200, 255, 200, 0.4) !important;
+.loyalty-card-container:hover .loyalty-card-glow-bg {
+  box-shadow: 0 0 40px 15px rgba(200, 255, 200, 0.5) !important;
 }
 
 a {

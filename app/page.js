@@ -34,7 +34,7 @@ export default function Home() {
             Nos Horaires
           </h2>
           <div style={{ position: 'relative', width: '100%', maxWidth: '600px', aspectRatio: '4/5', background: 'transparent' }}>
-            <Image src="/images/affiche.png" alt="Horaires d'ouverture" fill style={{ objectFit: 'contain' }} />
+            <Image src="/images/affiche.png" alt="Horaires d'ouverture" fill style={{ objectFit: 'contain', mixBlendMode: 'multiply' }} />
           </div>
         </section>
 

@@ -4,11 +4,11 @@ import Image from 'next/image';
 import { useCart } from '../context/CartContext';
 
 const burgers = [
-  { id: 'b1', name: 'Classique burger', price: 9, desc: 'Sauce, steak, salade, tomate, oignon, cheddar', image: '/images/burger_colore.png' },
-  { id: 'b2', name: 'BBQ burger', price: 9.5, desc: 'Sauce, steak+bacon, salade, tomate, oignon, cheddar', image: '/images/burger_colore.png' },
-  { id: 'b3', name: 'Chicken burger', price: 9.5, desc: 'Sauce, poulet fris, salade, tomate, oignon, cheddar', image: '/images/burger_colore.png' },
-  { id: 'b4', name: 'Occitanie burger', price: 14, desc: 'Sauce, saucisse de Toulouse, salade, tomate, oignon', image: '/images/burger_colore.png' },
-  { id: 'b5', name: 'Nouvelle Aquitaine burger', price: 14, desc: 'Sauce, magret de canard, salade, tomate, oignon', image: '/images/burger_colore.png' },
+  { id: 'b1', name: 'Classique burger', price: 9, desc: 'Sauce, steak, salade, tomate, oignon, cheddar', image: '/images/burger_classique.png' },
+  { id: 'b2', name: 'BBQ burger', price: 9.5, desc: 'Sauce, steak+bacon, salade, tomate, oignon, cheddar', image: '/images/burger_bbq.png' },
+  { id: 'b3', name: 'Chicken burger', price: 9.5, desc: 'Sauce, poulet fris, salade, tomate, oignon, cheddar', image: '/images/burger_poulet.png' },
+  { id: 'b4', name: 'Occitanie burger', price: 14, desc: 'Sauce, saucisse de Toulouse, salade, tomate, oignon', image: '/images/burger_occitanie.png' },
+  { id: 'b5', name: 'Nouvelle Aquitaine burger', price: 14, desc: 'Sauce, magret de canard, salade, tomate, oignon', image: '/images/burger_aquitaine.png' },
 ];
 
 const sauceOptions = ['BBQ', 'Ketchup', 'Mayonnaise', 'Blanche', 'Brésil', 'Biggy Burger', 'Algérienne', 'Samouraï', 'Fromagère'];
