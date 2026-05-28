@@ -59,7 +59,7 @@ export default function Popup() {
           ×
         </button>
         <img 
-          src="/images/ouverture.png" 
+          src="/images/ouverture.webp" 
           alt="Grande Ouverture" 
           style={{ 
             display: 'block',
